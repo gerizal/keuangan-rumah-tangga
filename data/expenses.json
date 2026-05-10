@@ -1,0 +1,121 @@
+{
+  "expenses": [
+    {
+      "id": "1a2b3c4d-0001-0001-0001-000000000001",
+      "date": "2026-05-10",
+      "category": "Makanan & Minuman",
+      "description": "Belanja sayur dan lauk pauk",
+      "amount": 85000,
+      "createdAt": "2026-05-10T08:00:00.000Z",
+      "updatedAt": "2026-05-10T08:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0002-0002-0002-000000000002",
+      "date": "2026-05-10",
+      "category": "Transportasi",
+      "description": "Bensin motor",
+      "amount": 50000,
+      "createdAt": "2026-05-10T09:00:00.000Z",
+      "updatedAt": "2026-05-10T09:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0003-0003-0003-000000000003",
+      "date": "2026-05-09",
+      "category": "Listrik & Air",
+      "description": "Tagihan listrik bulan April",
+      "amount": 320000,
+      "createdAt": "2026-05-09T10:00:00.000Z",
+      "updatedAt": "2026-05-09T10:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0004-0004-0004-000000000004",
+      "date": "2026-05-08",
+      "category": "Makanan & Minuman",
+      "description": "Makan siang keluarga",
+      "amount": 120000,
+      "createdAt": "2026-05-08T12:00:00.000Z",
+      "updatedAt": "2026-05-08T12:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0005-0005-0005-000000000005",
+      "date": "2026-05-07",
+      "category": "Kesehatan",
+      "description": "Obat-obatan apotek",
+      "amount": 75000,
+      "createdAt": "2026-05-07T14:00:00.000Z",
+      "updatedAt": "2026-05-07T14:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0006-0006-0006-000000000006",
+      "date": "2026-05-06",
+      "category": "Pendidikan",
+      "description": "SPP sekolah anak",
+      "amount": 500000,
+      "createdAt": "2026-05-06T08:00:00.000Z",
+      "updatedAt": "2026-05-06T08:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0007-0007-0007-000000000007",
+      "date": "2026-05-05",
+      "category": "Kebersihan",
+      "description": "Detergen, sabun, sampo",
+      "amount": 95000,
+      "createdAt": "2026-05-05T09:00:00.000Z",
+      "updatedAt": "2026-05-05T09:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0008-0008-0008-000000000008",
+      "date": "2026-05-03",
+      "category": "Hiburan",
+      "description": "Nonton bioskop keluarga",
+      "amount": 200000,
+      "createdAt": "2026-05-03T19:00:00.000Z",
+      "updatedAt": "2026-05-03T19:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0009-0009-0009-000000000009",
+      "date": "2026-05-01",
+      "category": "Tabungan",
+      "description": "Setoran tabungan bulanan",
+      "amount": 1000000,
+      "createdAt": "2026-05-01T08:00:00.000Z",
+      "updatedAt": "2026-05-01T08:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0010-0010-0010-000000000010",
+      "date": "2026-04-28",
+      "category": "Makanan & Minuman",
+      "description": "Belanja bulanan supermarket",
+      "amount": 650000,
+      "createdAt": "2026-04-28T10:00:00.000Z",
+      "updatedAt": "2026-04-28T10:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0011-0011-0011-000000000011",
+      "date": "2026-04-25",
+      "category": "Transportasi",
+      "description": "Servis motor",
+      "amount": 180000,
+      "createdAt": "2026-04-25T11:00:00.000Z",
+      "updatedAt": "2026-04-25T11:00:00.000Z"
+    },
+    {
+      "id": "1a2b3c4d-0012-0012-0012-000000000012",
+      "date": "2026-04-15",
+      "category": "Listrik & Air",
+      "description": "Tagihan air PDAM",
+      "amount": 85000,
+      "createdAt": "2026-04-15T09:00:00.000Z",
+      "updatedAt": "2026-04-15T09:00:00.000Z"
+    },
+    {
+      "date": "2026-05-10",
+      "category": "Kebersihan",
+      "description": "Laundry",
+      "amount": 50000,
+      "id": "0f561405-bced-4b07-a135-d1c56533e36f",
+      "createdAt": "2026-05-10T04:31:41.268Z",
+      "updatedAt": "2026-05-10T04:31:41.268Z"
+    }
+  ]
+}
