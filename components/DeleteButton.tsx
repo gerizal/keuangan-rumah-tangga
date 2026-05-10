@@ -1,6 +1,6 @@
 'use client'
 
-import { hapusPengeluaran } from '@/lib/actions'
+import { hapusTransaksi } from '@/lib/actions'
 import { Trash2 } from 'lucide-react'
 import { useTransition } from 'react'
 
@@ -8,10 +8,8 @@ export default function DeleteButton({ id }: { id: string }) {
   const [isPending, startTransition] = useTransition()
 
   function handleDelete() {
-    if (!confirm('Yakin ingin menghapus pengeluaran ini?')) return
-    startTransition(async () => {
-      await hapusPengeluaran(id)
-    })
+    if (!confirm('Yakin ingin menghapus transaksi ini?')) return
+    startTransition(async () => { await hapusTransaksi(id) })
   }
 
   return (

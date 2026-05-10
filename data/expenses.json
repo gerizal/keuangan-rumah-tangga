@@ -1,33 +1,6 @@
 {
   "expenses": [
     {
-      "id": "1a2b3c4d-0001-0001-0001-000000000001",
-      "date": "2026-05-10",
-      "category": "Makanan & Minuman",
-      "description": "Belanja sayur dan lauk pauk",
-      "amount": 85000,
-      "createdAt": "2026-05-10T08:00:00.000Z",
-      "updatedAt": "2026-05-10T08:00:00.000Z"
-    },
-    {
-      "id": "1a2b3c4d-0002-0002-0002-000000000002",
-      "date": "2026-05-10",
-      "category": "Transportasi",
-      "description": "Bensin motor",
-      "amount": 50000,
-      "createdAt": "2026-05-10T09:00:00.000Z",
-      "updatedAt": "2026-05-10T09:00:00.000Z"
-    },
-    {
-      "id": "1a2b3c4d-0003-0003-0003-000000000003",
-      "date": "2026-05-09",
-      "category": "Listrik & Air",
-      "description": "Tagihan listrik bulan April",
-      "amount": 320000,
-      "createdAt": "2026-05-09T10:00:00.000Z",
-      "updatedAt": "2026-05-09T10:00:00.000Z"
-    },
-    {
       "id": "1a2b3c4d-0004-0004-0004-000000000004",
       "date": "2026-05-08",
       "category": "Makanan & Minuman",
@@ -107,15 +80,6 @@
       "amount": 85000,
       "createdAt": "2026-04-15T09:00:00.000Z",
       "updatedAt": "2026-04-15T09:00:00.000Z"
-    },
-    {
-      "date": "2026-05-10",
-      "category": "Kebersihan",
-      "description": "Laundry",
-      "amount": 50000,
-      "id": "0f561405-bced-4b07-a135-d1c56533e36f",
-      "createdAt": "2026-05-10T04:31:41.268Z",
-      "updatedAt": "2026-05-10T04:31:41.268Z"
     }
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "name": "wage rizal",
+      "email": "wgerizal@gmail.com",
+      "passwordHash": "$2b$10$WTkyatZ1J2heV0bDBHTP8.zS90LUvVDU0uH03GFe/dJwzO.MbttAG",
+      "isPremium": false,
+      "customExpenseCategories": [],
+      "customIncomeCategories": [],
+      "createdAt": "2026-05-10T05:21:28.044Z"
+    }
+  ]
+}

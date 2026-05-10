@@ -1,0 +1,81 @@
+{
+  "transactions": [
+    {
+      "userId": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "type": "pendapatan",
+      "date": "2026-05-01",
+      "category": "Gaji / Upah",
+      "description": "Gaji dari ASTRNT",
+      "amount": 25000000,
+      "id": "2648a0b9-2ed3-4577-8088-abbfc1745fbd",
+      "createdAt": "2026-05-10T05:21:53.284Z",
+      "updatedAt": "2026-05-10T05:21:53.284Z"
+    },
+    {
+      "userId": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "type": "pengeluaran",
+      "date": "2026-05-01",
+      "category": "Lainnya",
+      "description": "Cicilan Rumah",
+      "amount": 4400000,
+      "id": "58f437eb-9498-48c9-b536-6cc40e066332",
+      "createdAt": "2026-05-10T05:22:17.366Z",
+      "updatedAt": "2026-05-10T05:22:17.366Z"
+    },
+    {
+      "userId": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "type": "pengeluaran",
+      "date": "2026-05-01",
+      "category": "Lainnya",
+      "description": "Credit Card BRI",
+      "amount": 3500000,
+      "id": "450b4f07-f09d-4cbe-b18c-acc643100ac4",
+      "createdAt": "2026-05-10T05:22:45.608Z",
+      "updatedAt": "2026-05-10T05:22:45.608Z"
+    },
+    {
+      "userId": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "type": "pengeluaran",
+      "date": "2026-05-01",
+      "category": "Lainnya",
+      "description": "Top up Dana",
+      "amount": 500000,
+      "id": "89ca99b8-67bc-4ea5-a860-4d93140699a0",
+      "createdAt": "2026-05-10T05:23:03.723Z",
+      "updatedAt": "2026-05-10T05:23:03.723Z"
+    },
+    {
+      "userId": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "type": "pengeluaran",
+      "date": "2026-05-01",
+      "category": "Lainnya",
+      "description": "Top up Gojek",
+      "amount": 1000000,
+      "id": "e334a4a6-33f8-41ac-9da4-cf72a28717e2",
+      "createdAt": "2026-05-10T05:23:23.426Z",
+      "updatedAt": "2026-05-10T05:23:23.426Z"
+    },
+    {
+      "userId": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "type": "pengeluaran",
+      "date": "2026-05-01",
+      "category": "Lainnya",
+      "description": "Cicilan Mayapada",
+      "amount": 2200000,
+      "id": "ac98934f-f9f3-4f4b-bd20-1d5b088647a3",
+      "createdAt": "2026-05-10T05:23:43.394Z",
+      "updatedAt": "2026-05-10T05:23:43.394Z"
+    },
+    {
+      "userId": "436e02a7-32bd-48f3-ab85-ad5ae1d8af32",
+      "type": "pengeluaran",
+      "date": "2026-05-01",
+      "category": "Makanan & Minuman",
+      "description": "Belanja Bulanan",
+      "amount": 3500000,
+      "id": "506c5332-8394-4e42-b105-94664a5054f6",
+      "createdAt": "2026-05-10T05:24:11.347Z",
+      "updatedAt": "2026-05-10T05:24:11.347Z"
+    }
+  ]
+}

@@ -1,62 +1,60 @@
 import fs from 'fs'
 import path from 'path'
-import { ExpenseData, Expense } from './types'
+import { TransactionData, Transaction } from './types'
 import { randomUUID } from 'crypto'
 
-const DATA_FILE = path.join(process.cwd(), 'data', 'expenses.json')
+const DATA_FILE = path.join(process.cwd(), 'data', 'transactions.json')
 
-function readData(): ExpenseData {
+function readData(): TransactionData {
   if (!fs.existsSync(DATA_FILE)) {
-    const initial: ExpenseData = { expenses: [] }
+    const initial: TransactionData = { transactions: [] }
     fs.writeFileSync(DATA_FILE, JSON.stringify(initial, null, 2), 'utf-8')
     return initial
   }
-  const raw = fs.readFileSync(DATA_FILE, 'utf-8')
-  return JSON.parse(raw) as ExpenseData
+  return JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8')) as TransactionData
 }
 
-function writeData(data: ExpenseData): void {
+function writeData(data: TransactionData): void {
   fs.writeFileSync(DATA_FILE, JSON.stringify(data, null, 2), 'utf-8')
 }
 
-export function getAllExpenses(): Expense[] {
-  const data = readData()
-  return data.expenses.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+export function getAllTransactions(userId: string): Transaction[] {
+  return readData().transactions
+    .filter(t => t.userId === userId)
+    .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
 }
 
-export function getExpenseById(id: string): Expense | undefined {
-  const data = readData()
-  return data.expenses.find((e) => e.id === id)
+export function getTransactionById(id: string, userId: string): Transaction | undefined {
+  return readData().transactions.find(t => t.id === id && t.userId === userId)
 }
 
-export function createExpense(input: Omit<Expense, 'id' | 'createdAt' | 'updatedAt'>): Expense {
+export function createTransaction(input: Omit<Transaction, 'id' | 'createdAt' | 'updatedAt'>): Transaction {
   const data = readData()
   const now = new Date().toISOString()
-  const expense: Expense = {
-    ...input,
-    id: randomUUID(),
-    createdAt: now,
-    updatedAt: now,
-  }
-  data.expenses.push(expense)
+  const transaction: Transaction = { ...input, id: randomUUID(), createdAt: now, updatedAt: now }
+  data.transactions.push(transaction)
   writeData(data)
-  return expense
+  return transaction
 }
 
-export function updateExpense(id: string, input: Partial<Omit<Expense, 'id' | 'createdAt'>>): Expense | null {
+export function updateTransaction(
+  id: string,
+  userId: string,
+  input: Partial<Omit<Transaction, 'id' | 'createdAt' | 'userId'>>
+): Transaction | null {
   const data = readData()
-  const idx = data.expenses.findIndex((e) => e.id === id)
+  const idx = data.transactions.findIndex(t => t.id === id && t.userId === userId)
   if (idx === -1) return null
-  data.expenses[idx] = { ...data.expenses[idx], ...input, updatedAt: new Date().toISOString() }
+  data.transactions[idx] = { ...data.transactions[idx], ...input, updatedAt: new Date().toISOString() }
   writeData(data)
-  return data.expenses[idx]
+  return data.transactions[idx]
 }
 
-export function deleteExpense(id: string): boolean {
+export function deleteTransaction(id: string, userId: string): boolean {
   const data = readData()
-  const before = data.expenses.length
-  data.expenses = data.expenses.filter((e) => e.id !== id)
-  if (data.expenses.length === before) return false
+  const before = data.transactions.length
+  data.transactions = data.transactions.filter(t => !(t.id === id && t.userId === userId))
+  if (data.transactions.length === before) return false
   writeData(data)
   return true
 }
